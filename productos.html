@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Enlace al CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>La Esquina Dulce</title>
+  <link rel="icon" href="img/logo.png" type="image/png">
+</head>
+
+<body>
+  <div class="logo-titulo">
+    <img src="img/logo.png" alt="Logo" class="logo">
+    <h1>La Esquina Dulce</h1>
+  </div>
+
+  <nav class="menu">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="productos.html" class="activo">Productos</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <h1 id="Inicio"></h1>
+
+  <h1 id="Productos"></h1>
+
+  <h1 id="Inicio"></h1>
+
+  <h1 id="Nosotros"></h1>
+
+  <section class="nosotros">
+    <h1>Productos</h1>
+  </section>
+  
+  <input type="text" id="buscador" placeholder="Buscar productos...">
+
+  <div class="contenedor">
+    
+    <div class="card">
+      <img src="img/factura.jpg">
+      <div class="texto">FACTURAS - $500</div>
+    </div>
+
+    <div class="card">
+      <img src="img/maicena.jpg">
+      <div class="texto">MAICENAS - $400</div>
+    </div>
+
+    <div class="card">
+      <img src="img/bizcochuelo.jpg">
+      <div class="texto">BIZCOCHUELO - $500</div>
+    </div>
+
+    <div class="card">
+      <img src="img/medialuna.jpg">
+      <div class="texto">MEDIALUNAS - $600</div>
+    </div>
+
+    <div class="card">
+      <img src="img/bollos.jpg">
+      <div class="texto">BOLLOS - $200</div>
+    </div>
+
+    <div class="card">
+      <img src="img/pastafrola.jpg">
+      <div class="texto">PASTAFROLAS - $500</div>
+    </div>
+
+    <div class="card">
+      <img src="img/rosca.jpg">
+      <div class="texto">ROSCA DE PASCUA - $700</div>
+    </div>
+
+    <div class="card">
+      <img src="img/cupcake.jpg">
+      <div class="texto">CUPCAKE - $600</div>
+    </div>
+
+    <div class="card">
+      <img src="img/tortillas.jpg">
+      <div class="texto">TORTILLAS - $500</div>
+    </div>
+
+    <div class="card">
+      <a href="bandeja.html" class="bandeja-btn">
+        <img src="img/bandeja.png" alt="Bandeja">
+        <div class="texto">BANDEJA PARA FIESTAS - $13.000</div>
+      </a>
+    </div>
+  </div>
+  
+    <script>
+        const buscador = document.getElementById("buscador");
+        const productos = document.querySelectorAll(".card");
+
+        buscador.addEventListener("keyup", function() {
+            const texto = buscador.value.toLowerCase();
+
+            productos.forEach(function(producto) {
+                const nombre = producto.textContent.toLowerCase();
+
+                if (nombre.includes(texto)) {
+                    producto.style.display = "block";
+                } else {
+                    producto.style.display = "none";
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
